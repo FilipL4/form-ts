@@ -16,7 +16,7 @@
             .container { @apply flex flex-col bg-white/50 rounded-md gap-3 p-3 justify-center mx-auto; }
             .form-row { @apply flex items-center justify-between gap-4; }
             
-            .result { @apply hidden max-w-xl text-left text-xl; }
+            .result { @apply max-w-xl text-left text-xl; }
         }
 
         @layer components {
@@ -32,45 +32,45 @@
         <h1>Kalkulačka lichoběžníku</h1>
     </header>
     <main class="main">
-        
-        <div class="container order-first content-evently">
+
+        <div class="container order-first content-evenly">
             <h2>Obvod lichoběžníku</h2>
             <div class="form-row">
-                <p>Strana a</p>
+                <p>Strana a (cm)</p>
                 <input type="number" id="input-oa">
             </div>
             <div class="form-row">
-                <p>Strana b</p>
+                <p>Strana b (cm)</p>
                 <input type="number" id="input-ob">
             </div>
             <div class="form-row">
-                <p>Strana c</p>
+                <p>Strana c (cm)</p>
                 <input type="number" id="input-oc">
             </div>
             <div class="form-row">
-                <p>Strana d</p>
+                <p>Strana d (cm)</p>
                 <input type="number" id="input-od">
             </div>
             <button id="btn-o">Vypočítej</button>
-            <p class="result" id="result-o"></p>
+            <p class="result hidden" id="result-o"></p>
         </div>
 
         <div class="container">
             <h2>Obsah lichoběžníku</h2>
             <div class="form-row">
-                <p>Strana a</p>
+                <p>Strana a (cm)</p>
                 <input type="number" id="input-sa">
             </div>
             <div class="form-row">
-                <p>Strana c</p>
+                <p>Strana c (cm)</p>
                 <input type="number" id="input-sc">
             </div>
             <div class="form-row">
-                <p>Výška</p>
+                <p>Výška (cm)</p>
                 <input type="number" id="input-sv">
             </div>
             <button id="btn-s">Vypočítej</button>
-            <p class="result" id="result-o"></p>
+            <p class="result hidden" id="result-s"></p>
         </div>
     </main>
     
