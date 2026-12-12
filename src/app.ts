@@ -27,12 +27,12 @@ interface VariablesArea {
 }
 
 function countPerimeter(a: number, b: number, c: number, d: number): number {return a + b + c + d;}
-function countArea(a: number, c: number, v: number): number {return ((a+c)*v)/2}
+function countArea(a: number, c: number, v: number): number {return ((a+c)*v)/2;}
 
 btn_o?.addEventListener("click", () => {
     result_o.classList.remove("hidden");
     if (!input_oa.value || !input_ob.value || !input_oc.value || !input_od.value) {
-        result_o.textContent = "Není dost informací na výpočet obvodu lichoběžníku."
+        result_o.textContent = "Není dost informací na výpočet obvodu lichoběžníku.";
     } else {
         const perimeterData: VariablesPerimeter = {
         side_a: Number(input_oa.value),
@@ -42,12 +42,7 @@ btn_o?.addEventListener("click", () => {
         result_perimeter: 0
         };
 
-        perimeterData.result_perimeter = countPerimeter(
-            perimeterData.side_a,
-            perimeterData.side_b,
-            perimeterData.side_c,
-            perimeterData.side_d
-        );
+        perimeterData.result_perimeter = countPerimeter(perimeterData.side_a, perimeterData.side_b, perimeterData.side_c, perimeterData.side_d);
 
         result_o.textContent = `Obvod: ${perimeterData.result_perimeter} cm`;
     }
@@ -56,7 +51,7 @@ btn_o?.addEventListener("click", () => {
 btn_s?.addEventListener("click", () => {
     result_s.classList.remove("hidden");
     if (!input_sa.value || !input_sc.value || !input_sv.value) {
-        result_s.textContent = "Není dost informací na výpočet obsahu lichoběžníku."
+        result_s.textContent = "Není dost informací na výpočet obsahu lichoběžníku.";
     } else {
         const areaData: VariablesArea = {
             side_a: Number(input_sa.value),
@@ -65,11 +60,7 @@ btn_s?.addEventListener("click", () => {
             result_area: 0
         };
 
-        areaData.result_area = countArea(
-            areaData.side_a,
-            areaData.side_c,
-            areaData.height
-        );
+        areaData.result_area = countArea(areaData.side_a, areaData.side_c, areaData.height);
 
         result_s.textContent = `Obsah: ${areaData.result_area} cm`;
     }
