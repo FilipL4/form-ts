@@ -27,7 +27,6 @@ interface VariablesArea {
 }
 
 function countPerimeter(a: number, b: number, c: number, d: number): number {return a + b + c + d;}
-
 function countArea(a: number, c: number, v: number): number {return ((a+c)*v)/2}
 
 btn_o?.addEventListener("click", () => {
