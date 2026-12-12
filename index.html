@@ -11,15 +11,16 @@
             body { @apply bg-sky-100; }
             header { @apply bg-emerald-900 py-2 text-center; }
             h1 { @apply text-3xl font-bold text-blue-50 py-8; }
+            h2 { @apply text-xl font-semibold; }
             .main { @apply flex flex-wrap justify-center gap-6 p-6 mx-auto; }
             .container { @apply flex flex-col bg-white/50 rounded-md gap-3 p-3 justify-center mx-auto; }
-            .form-row { @apply flex items-center justify-between; }
-            #result { @apply max-w-xl text-xl mx-auto; }
+            .form-row { @apply flex items-center justify-between gap-4; }
             
+            .result { @apply hidden max-w-xl text-left text-xl; }
         }
 
         @layer components {
-            input { @apply bg-white border border-slate-400 max-w-5xl rounded-full px-3; }
+            input { @apply bg-white border border-slate-400 rounded-full w-2/3 px-3; }
             button { @apply bg-emerald-700 text-blue-50 rounded-md px-2 py-2 mt-2 cursor-pointer; }
             button:active { @apply bg-emerald-600; }
         }
@@ -31,8 +32,9 @@
         <h1>Kalkulačka lichoběžníku</h1>
     </header>
     <main class="main">
+        
         <div class="container order-first content-evently">
-            <h2>Obvod</h2>
+            <h2>Obvod lichoběžníku</h2>
             <div class="form-row">
                 <p>Strana a</p>
                 <input type="number" id="input-oa">
@@ -50,11 +52,11 @@
                 <input type="number" id="input-od">
             </div>
             <button id="btn-o">Vypočítej</button>
+            <p class="result" id="result-o"></p>
         </div>
 
-
         <div class="container">
-            <h2>Obsah</h2>
+            <h2>Obsah lichoběžníku</h2>
             <div class="form-row">
                 <p>Strana a</p>
                 <input type="number" id="input-sa">
@@ -68,9 +70,8 @@
                 <input type="number" id="input-sv">
             </div>
             <button id="btn-s">Vypočítej</button>
+            <p class="result" id="result-o"></p>
         </div>
-
-        <p class="hidden" id="result"></p>
     </main>
     
     <script src="dist/app.js" defer></script>
