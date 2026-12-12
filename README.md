@@ -1,1 +1,0 @@
-"# readme mozna pak udelam" 

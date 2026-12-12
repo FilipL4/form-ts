@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulář</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @import "tailwindcss";
+        @layer base {
+            body { @apply bg-sky-100; }
+            header { @apply bg-emerald-900 py-2 text-center; }
+            h1 { @apply text-3xl font-bold text-blue-50 py-8; }
+            .main { @apply flex flex-wrap justify-center gap-6 p-6 mx-auto; }
+            .container { @apply flex flex-col bg-white/50 rounded-md gap-3 p-3 justify-center mx-auto; }
+            .form-row { @apply flex items-center justify-between; }
+            #result { @apply max-w-xl text-xl mx-auto; }
+            
+        }
+
+        @layer components {
+            input { @apply bg-white border border-slate-400 max-w-5xl rounded-full px-3; }
+            button { @apply bg-emerald-700 text-blue-50 rounded-md px-2 py-2 mt-2 cursor-pointer; }
+            button:active { @apply bg-emerald-600; }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Kalkulačka lichoběžníku</h1>
+    </header>
+    <main class="main">
+        <div class="container order-first content-evently">
+            <h2>Obvod</h2>
+            <div class="form-row">
+                <p>Strana a</p>
+                <input type="number" id="input-oa">
+            </div>
+            <div class="form-row">
+                <p>Strana b</p>
+                <input type="number" id="input-ob">
+            </div>
+            <div class="form-row">
+                <p>Strana c</p>
+                <input type="number" id="input-oc">
+            </div>
+            <div class="form-row">
+                <p>Strana d</p>
+                <input type="number" id="input-od">
+            </div>
+            <button id="btn-o">Vypočítej</button>
+        </div>
+
+
+        <div class="container">
+            <h2>Obsah</h2>
+            <div class="form-row">
+                <p>Strana a</p>
+                <input type="number" id="input-sa">
+            </div>
+            <div class="form-row">
+                <p>Strana c</p>
+                <input type="number" id="input-sc">
+            </div>
+            <div class="form-row">
+                <p>Výška</p>
+                <input type="number" id="input-sv">
+            </div>
+            <button id="btn-s">Vypočítej</button>
+        </div>
+
+        <p class="hidden" id="result"></p>
+    </main>
+    
+    <script src="dist/app.js" defer></script>
+</body>
+
+</html>
